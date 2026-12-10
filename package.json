@@ -1,0 +1,20 @@
+{
+  "name": "bitwisethought-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "coverage": "c8 node --test",
+    "coverage:ci": "c8 --reporter=text --reporter=cobertura --reporter=html --reporter=json-summary node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=junit.xml"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^7.10.0",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "c8": "^12.0.0"
+  }
+}
