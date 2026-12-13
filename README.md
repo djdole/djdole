@@ -3,10 +3,11 @@
 Software Developer with years of valuable experience at Docusign, Microsoft, and Amazon building automated test frameworks, internal developer tooling, and webhook integration systems for distributed, production-scale software. Proficient across C#, Ruby, Python, Java, PHP, and Node.js, with a track record of designing APIs, debugging complex production issues, and leading technical migrations. Skilled at partnering with developers and product managers throughout the SDLC, and at mentoring engineers on new teams.
 
 📍 Des Moines, WA<br>
-📧 [Dennis.Dole@djdole.net](mailto:Dennis.Dole+githubcom-djdole@djdole.net)<br>
+📧 [Dennis.Dole@djdole.net](mailto:Dennis.Dole+BitwiseThought-net-LLM-Career-Coach@djdole.net)<br>
 📱 734-218-2358<br>
 🔗 [ORCID](https://orcid.org/0000-0002-4442-0336)<br>
 🔗 [LinkedIn](https://www.linkedin.com/in/djdole/)<br>
+🔗 [GitHub](https://github.com/djdole)<br>
 🔗 [Portfolio](https://github.com/BitwiseThought-net)
 
 ---
@@ -18,7 +19,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 **Operating Systems:** Windows, Unix, Linux, custom<br>
 **Test Automation Frameworks:** Selenium, Playwright, Echo, Docusign's SAW Ruby framework, KAF (Kahuna Automation Framework), custom API test/automation harnesses, TestNG, iMacros, Cucumber (BDD), Page Object Model<br>
 **Frontend & Mobile Testing:** Angular (manual + Selenium automated testing), React (manual + Selenium automated testing), mobile application manual testing, Playwright (JavaScript/TypeScript), Java Swing (desktop UI), Cross-browser testing, Parallel testing<br>
-**Unit & Integration Testing:** nUnit, xUnit, jUnit, PHPUnit, WTT (Microsoft internal), SAW (Docusign internal), TestNG<br>
+**Unit & Integration Testing:** nUnit, xUnit, junit, PHPUnit, WTT (Microsoft internal), SAW (Docusign internal), TestNG<br>
 **Test Management & Planning:** MTM, TFS, test plan design, bug triage, exploratory testing (black/white box), Team Track (defect tracking), Playwright reports, Cucumber reports, test reporting<br>
 **Performance Testing:** JMeter<br>
 **CI/CD & DevOps:** Jenkins, Hudson, Octopus, Azure Pipelines, GitHub Actions / GitHub Workflows, Docker, Kubernetes, Ansible, CI/CD, CI/CD pipelines, Continuous Integration/Continuous Delivery (CI/CD), Terraform, Azure, Ant, GitHub<br>
@@ -41,7 +42,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ## 💼 Experience
 
 ### Software Development Engineer
-#### Freelance (Self-Employed)  -  **2025-08 to Present**
+#### Freelance (Self-Employed)  -  **Aug 2025 to Present**
 * Freelancing * Playwright * JavaScript * TypeScript * Python * PowerShell * Bash * Shell scripting * CI/CD * GitHub Actions * LLM * Ollama * GitHub Copilot * Claude Code * Claude.ai * Perplexity *
 
 - Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
@@ -52,7 +53,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 - Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments.
 
 ### Software Developer
-#### Docusign, Inc.  -  **2024-03 to 2025-07**
+#### Docusign, Inc.  -  **Mar 2024 to Jul 2025**
 * Docusign Connect * Connect Test Listener (webhook) * Ruby Webhook Test Interface * x509 Certificate Management *
 
 - Designed, implemented, and maintained the Connect Team APIListener webhook tool, a production service used for automated end-to-end validation of webhook delivery.
@@ -62,7 +63,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 - Partnered with Product Management to reproduce, triage, and resolve customer upgrade and configuration issues.
 
 ### Software Design Engineer in Test (SDET)
-#### Docusign, Inc.  -  **2013-11 to 2024-03**
+#### Docusign, Inc.  -  **Nov 2013 to Mar 2024**
 * Docusign Connect * Product Incubation Team * Docusign Print Tool (deprecated) *
 
 - Designed and built automated test frameworks and a custom API request communication layer using NUnit and Selenium.
@@ -79,20 +80,20 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 - Conducted manual mobile application testing for approximately six months, verifying functionality and user experience across mobile platforms.
 
 ### SDET2
-#### Microsoft Engineering Excellence  -  **2012-01 to 2013-06**
+#### Microsoft Engineering Excellence  -  **Jan 2012 to Jun 2013**
 * Team Foundation Server * Microsoft Test Manager * C# *
 
 - Designed and implemented automated tests for Quality Essentials v3 Client and Server.
 - Collaborated with developers, PMs, and leads to ensure quality testing of existing and new features.
 
 ### SDET2
-#### Amazon  -  **2011-11 to 2012-01**
+#### Amazon  -  **Nov 2011 to Jan 2012**
 * Linux * Eclipse * Hudson * Ant * TestNG * Java * Selenium *
 
 - Automated manual test cases to improve execution efficiency and coverage.
 
 ### SDET
-#### Microsoft Live  -  **2011-04 to 2011-10**
+#### Microsoft Live  -  **Apr 2011 to Oct 2011**
 * C# * SQL * WTT * Kahuna Automation Framework (KAF) * NUnit * Source Depot * HyperV * Octopus *
 
 - Designed and implemented a KAF-based test automation framework to execute Build Verification Tests (BVTs) for the BaR team.
@@ -100,7 +101,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 - Tested and documented issues across current and related product features.
 
 ### SDET
-#### Microsoft Health Solutions Group  -  **2008-02 to 2010-11**
+#### Microsoft Health Solutions Group  -  **Feb 2008 to Nov 2010**
 * C# * SQL * WTT * Echo * KAF * NUnit * iMacros * REST * XML * HyperV *
 
 - Designed, updated, and maintained test plans for owned and shared product features.
@@ -110,14 +111,14 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 - Partnered with management, developers, UX, and operations to ensure product quality met release standards.
 
 ### Software Engineer
-#### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **2006-03 to 2008-02**
+#### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **Mar 2006 to Feb 2008**
 * Borland JBuilder * Java * Swing * Borland C++ * Oracle SQL * PVCS/Serena *
 
 - Designed, developed, and debugged desktop applications using Borland C++ and Java, resolving defects tracked in Team Track.
 - Automated Excel-based reporting integrated with a SQL trouble-ticket tracking system for contract customers.
 
 ### Quality Assurance Engineer
-#### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **2005-03 to 2006-08**
+#### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **Mar 2005 to Aug 2006**
 * Excel * iMacros * Visual Basic * Team Track *
 
 - Developed and maintained system and regression test plans for existing and new software applications.
@@ -157,5 +158,5 @@ Issued Sep 2026
 
 ---
 
-📫 Reach out at [Dennis.Dole@djdole.net](mailto:Dennis.Dole+githubcom-djdole@djdole.net) or connect on [LinkedIn](https://www.linkedin.com/in/djdole/).<br>
-(Generated using [djdole LLM-Career-Coach](https://github.com/djdole/LLM-Career-Coach).)
+📫 Reach out at [Dennis.Dole@djdole.net](mailto:Dennis.Dole+BitwiseThought-net-LLM-Career-Coach@djdole.net) or connect on [LinkedIn](https://www.linkedin.com/in/djdole/).<br>
+(Generated using [BitwiseThought-net LLM-Career-Coach](https://github.com/BitwiseThought-net/LLM-Career-Coach).)
