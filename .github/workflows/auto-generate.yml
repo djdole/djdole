@@ -9,7 +9,7 @@ on:
       - profile.json
       - README.template.md
       - RESUME.template.md
-      - .github/workflows/generate-files.yml
+      - .github/workflows/auto-generate.yml
   workflow_dispatch:
 
 permissions:
