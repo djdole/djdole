@@ -1,0 +1,24 @@
+name: Analyze job fit
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Job posting URL or text
+        required: true
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: BitwiseThought-net/LLM-Career-Coach/analyze-job-fit@v1
+        with:
+          litellm-base-url: ${{ secrets.LITELLM_BASE_URL }}
+          litellm-api-key: ${{ secrets.LITELLM_API_KEY }}
+          litellm-model: ${{ vars.LITELLM_MODEL }}
+          litellm-timeout: '3000'
+          job-description: ${{ inputs.job }}
+          
