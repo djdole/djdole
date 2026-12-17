@@ -26,10 +26,9 @@
 ### {{JOB_TITLE}}
 #### {{COMPANY}}  -  **{{START_MONTH_YEAR}} to {{END_MONTH_YEAR}}**
 * {{TEAM_CONTEXT_ITEM}}, {{TEAM_CONTEXT_ITEM}}, ...
-
-- {{BULLET}}
-- {{BULLET}}
-<!-- ...one "- {{BULLET}}" line per bullet for this job... -->
+    - {{BULLET}}
+    - {{BULLET}}
+<!-- ...one "    - {{BULLET}}" 4-space indented line, per bullet for this job... -->
 
 <!-- Omit the "* team context *" line entirely for a job with no team_context. -->
 
