@@ -44,10 +44,12 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           REPORT: job-fit-analysis.md
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB: ${{ inputs.job }}
         run: |
-          attachments=(-F "file=@\"$REPORT\";encoder=base64")
+          { printf 'Workflow run: %s\n\nJob: %s\n\n' "$RUN_URL" "$JOB"; cat "$REPORT"; } > email-body.md
           curl -sS --fail --ssl-reqd "$SMTP_URL" --user "$SMTP_USERNAME:$SMTP_PASSWORD" \
             --mail-from "<$SMTP_USERNAME>" --mail-rcpt "<$EMAIL_TO>" \
-            -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: Job fit analysis" \
-            -F '=(;type=multipart/mixed' -F '=The report is attached.' "${attachments[@]}" -F '=)'
+            -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: Job fit analysis: $RUN_URL" \
+            -F "=<email-body.md;type=text/plain; charset=utf-8;encoder=base64"
             
