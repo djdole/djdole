@@ -15,10 +15,39 @@ jobs:
         with:
           persist-credentials: false
       - uses: BitwiseThought-net/LLM-Career-Coach/analyze-job-fit@v1
+        id: results
         with:
           litellm-base-url: ${{ secrets.LITELLM_BASE_URL }}
           litellm-api-key: ${{ secrets.LITELLM_API_KEY }}
           litellm-model: ${{ vars.LITELLM_MODEL }}
           litellm-timeout: '3000'
           job-description: ${{ inputs.job }}
-          
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: job-fit
+          path: ${{ steps.results.outputs.report }}
+          retention-days: 1
+
+  email:
+    needs: analyze
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: job-fit
+
+      - name: Email the report
+        env:
+          SMTP_URL: ${{ secrets.SMTP_URL }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          REPORT: job-fit-analysis.md
+        run: |
+          attachments=(-F "file=@\"$REPORT\";encoder=base64")
+          curl -sS --fail --ssl-reqd "$SMTP_URL" --user "$SMTP_USERNAME:$SMTP_PASSWORD" \
+            --mail-from "<$SMTP_USERNAME>" --mail-rcpt "<$EMAIL_TO>" \
+            -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: Job fit analysis" \
+            -F '=(;type=multipart/mixed' -F '=The report is attached.' "${attachments[@]}" -F '=)'
+            
