@@ -157,6 +157,10 @@ jobs:
       - name: Open a pull request with the generated files
         uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
         with:
+          # A pull request opened by the built-in token is authored by github-actions[bot],
+          # whose checks wait for a maintainer to approve them. With AUTO_PR_TOKEN (a
+          # personal access token) it is opened as you, so checks run at once.
+          token: ${{ secrets.AUTO_PR_TOKEN || secrets.GITHUB_TOKEN }}
           branch: auto/generate-files
           delete-branch: true
           add-paths: |
@@ -165,3 +169,4 @@ jobs:
           commit-message: "${{ steps.timestamp.outputs.value }} Regenerate resumes, cover letters and README.md"
           title: "Auto: regenerate files from profile.json"
           body: LLM output. Read the diff before merging.
+          
