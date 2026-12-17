@@ -8,7 +8,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 🔗 [ORCID](https://orcid.org/0000-0002-4442-0336)<br>
 🔗 [LinkedIn](https://www.linkedin.com/in/djdole/)<br>
 🔗 [GitHub](https://github.com/djdole)<br>
-🔗 [BitwiseThought-net](https://github.com/BitwiseThought-net)
+🔗 [Portfolio](https://github.com/BitwiseThought-net)
 
 ---
 
@@ -44,85 +44,76 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ### Software Development Engineer
 #### Freelance (Self-Employed)  -  **Aug 2025 to Present**
 * Freelancing, Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity
-
-- Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
-- Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript.
-- Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API.
-- Designed a structured JSON knowledge base and repeatable prompt instructions that let a local LLM running on Ollama generate tailored resumes and cover letters.
-- Applied AI-assisted development tools, including GitHub Copilot, Claude Code, Claude.ai, and Perplexity, to accelerate coding, debugging, research, and documentation.
-- Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments.
+    - Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
+    - Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript.
+    - Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API.
+    - Designed a structured JSON knowledge base and repeatable prompt instructions that let a local LLM running on Ollama generate tailored resumes and cover letters.
+    - Applied AI-assisted development tools, including GitHub Copilot, Claude Code, Claude.ai, and Perplexity, to accelerate coding, debugging, research, and documentation.
+    - Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments.
 
 ### Software Developer
 #### Docusign, Inc.  -  **Mar 2024 to Jul 2025**
 * Docusign Connect, Connect Test Listener (webhook), Ruby Webhook Test Interface, x509 Certificate Management
-
-- Designed, implemented, and maintained the Connect Team APIListener webhook tool, a production service used for automated end-to-end validation of webhook delivery.
-- Built and maintained a Ruby-based webhook testing application enabling fast, safe switching of targeted webhook endpoints, while preserving operational functionality across internal Docusign systems.
-- Led a migration to a new internal x509 certificate for Docusign Connect webhook connections, coordinating certificate rotation and deployment validation with 5+ internal engineering teams.
-- Improved the stability and reliability of internal webhook tooling relied on by automation and developer initiatives.
-- Partnered with Product Management to reproduce, triage, and resolve customer upgrade and configuration issues.
+    - Designed, implemented, and maintained the Connect Team APIListener webhook tool, a production service used for automated end-to-end validation of webhook delivery.
+    - Built and maintained a Ruby-based webhook testing application enabling fast, safe switching of targeted webhook endpoints, while preserving operational functionality across internal Docusign systems.
+    - Led a migration to a new internal x509 certificate for Docusign Connect webhook connections, coordinating certificate rotation and deployment validation with 5+ internal engineering teams.
+    - Improved the stability and reliability of internal webhook tooling relied on by automation and developer initiatives.
+    - Partnered with Product Management to reproduce, triage, and resolve customer upgrade and configuration issues.
 
 ### Software Design Engineer in Test (SDET)
 #### Docusign, Inc.  -  **Nov 2013 to Mar 2024**
 * Docusign Connect, Product Incubation Team, Docusign Print Tool (deprecated)
-
-- Designed and built automated test frameworks and a custom API request communication layer using NUnit and Selenium.
-- Engineered obfuscated interfaces and test frameworks supporting webhook endpoint selection for automated and manual testing.
-- Developed sample HMAC-authenticated webhook integration code and ported it to Java, PHP, Python, C#, Ruby, and Node.js for customer-facing developer documentation.
-- Debugged product issues and authored clear, reproducible bug reports including environment details, stack traces, and metrics.
-- Maintained and extended existing automated test suites to sustain reliable coverage of product code.
-- Participated in code reviews for new features, automation, and bug fixes alongside developers.
-- Planned and organized bug-bash events, giving developers, testers, and managers early access to alpha features.
-- Participated in bug triage of internal and customer-reported issues, and in dev/QA on-call rotations.
-- Collaborated with release management to verify successful deployment and configuration of releases.
-- Trained and mentored new developers, testers, and team leads.
-- Performed manual and Selenium-based automated testing of Angular and React front-end applications, verifying UI functionality and catching regressions ahead of release.
-- Conducted manual mobile application testing for approximately six months, verifying functionality and user experience across mobile platforms.
+    - Designed and built automated test frameworks and a custom API request communication layer using NUnit and Selenium.
+    - Engineered obfuscated interfaces and test frameworks supporting webhook endpoint selection for automated and manual testing.
+    - Developed sample HMAC-authenticated webhook integration code and ported it to Java, PHP, Python, C#, Ruby, and Node.js for customer-facing developer documentation.
+    - Debugged product issues and authored clear, reproducible bug reports including environment details, stack traces, and metrics.
+    - Maintained and extended existing automated test suites to sustain reliable coverage of product code.
+    - Participated in code reviews for new features, automation, and bug fixes alongside developers.
+    - Planned and organized bug-bash events, giving developers, testers, and managers early access to alpha features.
+    - Participated in bug triage of internal and customer-reported issues, and in dev/QA on-call rotations.
+    - Collaborated with release management to verify successful deployment and configuration of releases.
+    - Trained and mentored new developers, testers, and team leads.
+    - Performed manual and Selenium-based automated testing of Angular and React front-end applications, verifying UI functionality and catching regressions ahead of release.
+    - Conducted manual mobile application testing for approximately six months, verifying functionality and user experience across mobile platforms.
 
 ### SDET2
 #### Microsoft Engineering Excellence  -  **Jan 2012 to Jun 2013**
 * Team Foundation Server, Microsoft Test Manager, C#
-
-- Designed and implemented automated tests for Quality Essentials v3 Client and Server.
-- Collaborated with developers, PMs, and leads to ensure quality testing of existing and new features.
+    - Designed and implemented automated tests for Quality Essentials v3 Client and Server.
+    - Collaborated with developers, PMs, and leads to ensure quality testing of existing and new features.
 
 ### SDET2
 #### Amazon  -  **Nov 2011 to Jan 2012**
 * Linux, Eclipse, Hudson, Ant, TestNG, Java, Selenium
-
-- Automated manual test cases to improve execution efficiency and coverage.
+    - Automated manual test cases to improve execution efficiency and coverage.
 
 ### SDET
 #### Microsoft Live  -  **Apr 2011 to Oct 2011**
 * C#, SQL, WTT, Kahuna Automation Framework (KAF), NUnit, Source Depot, HyperV, Octopus
-
-- Designed and implemented a KAF-based test automation framework to execute Build Verification Tests (BVTs) for the BaR team.
-- Owned test features end-to-end, collaborating with developers and product managers to plan and execute strategy.
-- Tested and documented issues across current and related product features.
+    - Designed and implemented a KAF-based test automation framework to execute Build Verification Tests (BVTs) for the BaR team.
+    - Owned test features end-to-end, collaborating with developers and product managers to plan and execute strategy.
+    - Tested and documented issues across current and related product features.
 
 ### SDET
 #### Microsoft Health Solutions Group  -  **Feb 2008 to Nov 2010**
 * C#, SQL, WTT, Echo, KAF, NUnit, iMacros, REST, XML, HyperV
-
-- Designed, updated, and maintained test plans for owned and shared product features.
-- Built and maintained web-app automation to increase test case execution efficiency.
-- Performed exploratory black- and white-box testing to proactively mitigate release risk.
-- Participated in bug triage to review, prioritize, and delegate issue resolution.
-- Partnered with management, developers, UX, and operations to ensure product quality met release standards.
+    - Designed, updated, and maintained test plans for owned and shared product features.
+    - Built and maintained web-app automation to increase test case execution efficiency.
+    - Performed exploratory black- and white-box testing to proactively mitigate release risk.
+    - Participated in bug triage to review, prioritize, and delegate issue resolution.
+    - Partnered with management, developers, UX, and operations to ensure product quality met release standards.
 
 ### Software Engineer
 #### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **Mar 2006 to Feb 2008**
 * Borland JBuilder, Java, Swing, Borland C++, Oracle SQL, PVCS/Serena
-
-- Designed, developed, and debugged desktop applications using Borland C++ and Java, resolving defects tracked in Team Track.
-- Automated Excel-based reporting integrated with a SQL trouble-ticket tracking system for contract customers.
+    - Designed, developed, and debugged desktop applications using Borland C++ and Java, resolving defects tracked in Team Track.
+    - Automated Excel-based reporting integrated with a SQL trouble-ticket tracking system for contract customers.
 
 ### Quality Assurance Engineer
 #### Cosworth Tech Inc. / MAHLE Powertrain LLC  -  **Mar 2005 to Aug 2006**
 * Excel, iMacros, Visual Basic, Team Track
-
-- Developed and maintained system and regression test plans for existing and new software applications.
-- Performed software validation across multiple projects to ensure product quality prior to release.
+    - Developed and maintained system and regression test plans for existing and new software applications.
+    - Performed software validation across multiple projects to ensure product quality prior to release.
 
 ---
 
