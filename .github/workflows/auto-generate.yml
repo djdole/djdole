@@ -169,3 +169,4 @@ jobs:
           commit-message: "${{ steps.timestamp.outputs.value }} Regenerate resumes, cover letters and README.md"
           title: "Auto: regenerate files from profile.json"
           body: LLM output. Read the diff before merging.
+          
