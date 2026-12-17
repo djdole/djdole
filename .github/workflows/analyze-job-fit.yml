@@ -37,6 +37,29 @@ jobs:
         with:
           name: job-fit
 
+      - name: Convert to HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: job-fit-analysis.md
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB: ${{ inputs.job }}
+        run: |
+          # Plain-text version, for mail apps that don't show HTML
+          { printf 'Workflow run: %s\n\nJob: %s\n\n' "$RUN_URL" "$JOB"; cat "$REPORT"; } > email-body.md
+
+          # HTML version, rendered by GitHub's Markdown API
+          job_html=$(printf '%s' "$JOB" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g')
+          {
+            echo '<!DOCTYPE html><html><head><meta charset="utf-8"><style>'
+            echo 'body { font-family: Arial, sans-serif; line-height: 1.5; }'
+            echo 'table { border-collapse: collapse; } th, td { border: 1px solid #ccc; padding: 6px 10px; }'
+            echo '</style></head><body>'
+            printf '<p><a href="%s">View the workflow run</a></p>\n' "$RUN_URL"
+            printf '<p><strong>Job:</strong> %s</p>\n<hr>\n' "$job_html"
+            gh api --method POST markdown -f mode=markdown -F text=@"$REPORT"
+            echo '</body></html>'
+          } > email-body.html
+
       - name: Email the report
         env:
           SMTP_URL: ${{ secrets.SMTP_URL }}
@@ -44,16 +67,15 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_REPLY_TO: ${{ secrets.EMAIL_REPLY_TO }}
-          REPORT: job-fit-analysis.md
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          JOB: ${{ inputs.job }}
         run: |
-          { printf 'Workflow run: %s\n\nJob: %s\n\n' "$RUN_URL" "$JOB"; cat "$REPORT"; } > email-body.md
           reply_to=()
           if [ -n "$EMAIL_REPLY_TO" ]; then reply_to=(-H "Reply-To: <$EMAIL_REPLY_TO>"); fi
           curl -sS --fail --ssl-reqd "$SMTP_URL" --user "$SMTP_USERNAME:$SMTP_PASSWORD" \
             --mail-from "<$SMTP_USERNAME>" --mail-rcpt "<$EMAIL_TO>" \
             -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: Job fit analysis: $RUN_URL" \
             "${reply_to[@]}" \
-            -F "=<email-body.md;type=text/plain; charset=utf-8;encoder=base64"
-            
+            -F '=(;type=multipart/alternative' \
+            -F "=<email-body.md;type=text/plain; charset=utf-8;encoder=base64" \
+            -F "=<email-body.html;type=text/html; charset=utf-8;encoder=base64" \
+            -F '=)'
