@@ -14,10 +14,15 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
 
       - name: Create Pull Request if not exists
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # A pull request opened by the built-in token is authored by github-actions[bot],
+          # whose checks wait for a maintainer to approve them. With AUTO_PR_TOKEN (a
+          # personal access token, see the README) it is opened as you, so checks run at once.
+          GH_TOKEN: ${{ secrets.AUTO_PR_TOKEN || secrets.GITHUB_TOKEN }}
           BRANCH: ${{ github.ref_name }}
         run: |
           # Check if a PR already exists for this branch
@@ -33,3 +38,4 @@ jobs:
           else
             echo "✅ PR already exists. Skipping creation."
           fi
+          
