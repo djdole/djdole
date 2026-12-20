@@ -1,3 +1,17 @@
+# Run from the Actions tab with a job posting URL or pasted text. It analyzes the job against
+# your profile.json, then emails the report (as HTML and plain text) through your own mail account.
+# Copy to .github/workflows/analyze-job-fit.yml in your profile repository.
+#
+# The email layout (subject, style and body) is in EMAIL.template.md. Copy that file to the root of
+# your repository, and .github/scripts/render-email.py (which fills it in) to the same path. Then
+# edit the template, not this file, to change the email. Without the template, a built-in default
+# layout is used.
+#
+# Needs: profile.json, and the secrets LITELLM_BASE_URL, LITELLM_API_KEY, SMTP_URL, SMTP_USERNAME,
+# SMTP_PASSWORD and EMAIL_TO. Optional: the secret EMAIL_REPLY_TO, and the variable LITELLM_MODEL.
+# SMTP_URL looks like smtps://smtp.example.com:465 (or smtp://smtp.example.com:587 for STARTTLS).
+#
+# In a public repository, the pasted job text and the report are visible in the run.
 name: Analyze job fit
 on:
   workflow_dispatch:

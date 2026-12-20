@@ -10,3 +10,9 @@ node_modules/
 *.zip
 coverage/
 junit.xml
+
+# Test runs
+.pytest_cache/
+__pycache__/
+.coverage
+coverage.xml

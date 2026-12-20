@@ -29,6 +29,16 @@
     "sdet",
     "Sdet",
     "SDET",
-    "SDLC"
+    "SDLC",
+    "capsys",
+    "Ingénieur",
+    "litellm",
+    "logiciel",
+    "nonblank",
+    "pytest",
+    "pyyaml",
+    "reqd",
+    "smtps",
+    "STARTTLS"
   ]
 }
