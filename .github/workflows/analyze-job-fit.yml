@@ -33,32 +33,29 @@ jobs:
     needs: analyze
     runs-on: ubuntu-latest
     steps:
+      # Only the email template and its renderer; the layout lives in EMAIL.template.md.
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            EMAIL.template.md
+            .github/scripts/render-email.py
+          sparse-checkout-cone-mode: false
+
       - uses: actions/download-artifact@v8
         with:
           name: job-fit
 
-      - name: Convert to HTML
+      - name: Build the email
         env:
           GH_TOKEN: ${{ github.token }}
           REPORT: job-fit-analysis.md
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          RUN_ID: ${{ github.run_id }}
+          REPOSITORY: ${{ github.repository }}
           JOB: ${{ inputs.job }}
-        run: |
-          # Plain-text version, for mail apps that don't show HTML
-          { printf 'Workflow run: %s\n\nJob: %s\n\n' "$RUN_URL" "$JOB"; cat "$REPORT"; } > email-body.md
-
-          # HTML version, rendered by GitHub's Markdown API
-          job_html=$(printf '%s' "$JOB" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g')
-          {
-            echo '<!DOCTYPE html><html><head><meta charset="utf-8"><style>'
-            echo 'body { font-family: Arial, sans-serif; line-height: 1.5; }'
-            echo 'table { border-collapse: collapse; } th, td { border: 1px solid #ccc; padding: 6px 10px; }'
-            echo '</style></head><body>'
-            printf '<p><a href="%s">View the workflow run</a></p>\n' "$RUN_URL"
-            printf '<p><strong>Job:</strong> %s</p>\n<hr>\n' "$job_html"
-            gh api --method POST markdown -f mode=markdown -F text=@"$REPORT"
-            echo '</body></html>'
-          } > email-body.html
+        # Writes email-subject.txt, email-body.md (plain text) and email-body.html
+        run: python3 .github/scripts/render-email.py
 
       - name: Email the report
         env:
@@ -67,13 +64,13 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_REPLY_TO: ${{ secrets.EMAIL_REPLY_TO }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           reply_to=()
           if [ -n "$EMAIL_REPLY_TO" ]; then reply_to=(-H "Reply-To: <$EMAIL_REPLY_TO>"); fi
+          subject=$(<email-subject.txt)
           curl -sS --fail --ssl-reqd "$SMTP_URL" --user "$SMTP_USERNAME:$SMTP_PASSWORD" \
             --mail-from "<$SMTP_USERNAME>" --mail-rcpt "<$EMAIL_TO>" \
-            -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: Job fit analysis: $RUN_URL" \
+            -H "From: <$SMTP_USERNAME>" -H "To: <$EMAIL_TO>" -H "Subject: $subject" \
             "${reply_to[@]}" \
             -F '=(;type=multipart/alternative' \
             -F "=<email-body.md;type=text/plain; charset=utf-8;encoder=base64" \
