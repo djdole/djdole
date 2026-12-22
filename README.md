@@ -43,7 +43,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ## 💼 Experience
 
 ### Software Development Engineer
-#### Freelance (Self-Employed)  -  **Aug 2025 to Present**
+#### Freelance (Self-Employed)  -  **Jul 2025 to Present**
 * Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity
     - Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
     - Developed automated browser and end-to-end tests with Playwright in JavaScript and TypeScript, enhancing testing efficiency.
