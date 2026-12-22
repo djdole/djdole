@@ -30,8 +30,8 @@ Experienced Software Developer and SDET with 15+ years at Docusign, Microsoft, a
 - **Security:** security reviews
 
 ## Work Experience
-### Developer | Aug 2025 to Present
-*Freelance (Self-Employed) · Freelancing, Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity*
+### Developer | Jul 2025 to Present
+*Freelance (Self-Employed) · Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity*
 - Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
 - Developed automated browser and end-to-end tests with Playwright in JavaScript and TypeScript, enhancing testing efficiency.
 - Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call LLM APIs for tailored generative content.
