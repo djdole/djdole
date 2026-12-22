@@ -5,7 +5,7 @@
       "Dennis_Dole_Resume__SDE_.pdf",
       "Dennis_Dole_Resume__SDET_.pdf"
     ],
-    "last_updated": "2026-11-08 (v11)",
+    "last_updated": "2026-12-22 (v14)",
     "output_rules": {
       "never_fabricate": "Do not invent skills, employers, dates, degrees, certifications, or quantified metrics that are not present in this knowledge base.",
       "never_use_em_dash": "NEVER use the em dash character (Unicode U+2014, the long dash) anywhere in generated output (resumes, cover letters, README, any format). Use a comma, period, colon, semicolon, or parentheses instead depending on context, or restructure the sentence. This applies to all generated formats (pdf, docx, txt, md, json) and to any newly authored summary/bullet/cover-letter text, not just content copied from this file.",
@@ -59,6 +59,33 @@
       "certifications_readme_placement": "In the generated GitHub profile README, list certifications inside the Education section after the degrees, newest first, each as '**<name> (<type>)**', then the issuer, then 'Issued <Mon YYYY>' (no field of study, and 'Issued' instead of 'Graduated'). Include every certification unless its include_in_readme_education is false."
     },
     "change_log": [
+      {
+        "version": "v14",
+        "date": "2026-12-22",
+        "changes": [
+          "Added meta.knowledge_base_update_rules.patent_sync with instructions for maintaining the 'patents' section.",
+          "Previous version stamp: 2026-12-22 (v13)."
+        ]
+      },
+      {
+        "version": "v13",
+        "date": "2026-12-22",
+        "changes": [
+          "Added top-level 'patents' section with US12361120B2.",
+          "Synced two new keywords into skills.apis_and_web_servers and added a strongest_differentiators line.",
+          "Previous version stamp: 2026-12-22 (v12)."
+        ]
+      },
+      {
+        "version": "v12",
+        "date": "2026-12-22",
+        "changes": [
+          "Merged freelance.txt into the Freelance (Self-Employed) role: reworded freelance_1 to freelance_3 (earlier wording kept in 'previous_text') and added freelance_7 to freelance_9.",
+          "Synced new keywords into role technologies and the skills object; added the 'security' skills category.",
+          "Not changed: freelance start_date (file has 2025-08, freelance.txt says Jul 2025).",
+          "Previous version stamp: 2026-11-08 (v11)."
+        ]
+      },
       {
         "version": "v11",
         "date": "2026-11-08",
@@ -146,7 +173,8 @@
       "certification_sync": "When a certification is added to the 'certifications' array, add every keyword in its 'skills_covered' list to the matching 'skills' category, using the same keyword-sync steps as for new experience. A skill backed only by a certification (no role used it) is allowed; set the entry's 'backed_by_certification' field so the skill's source is traceable, and do not claim it in a role's bullets or technologies unless it was actually applied in that role.",
       "variant_sync": "When adding a new variant (for example SRE): add summary_variants.<VARIANT>, add title_by_variant.<VARIANT> to EVERY work_experience entry (reuse the real title where the role is not variant-specific), and, only if it needs a non-default skills heading or a blank/custom file-name acronym, add variant_settings.<VARIANT> with 'skills_heading' and/or 'job_acronym'. A variant_settings entry with 'job_acronym' null or '' produces file names without the acronym; omitting the key keeps the variant name as the acronym. Never remove an existing variant.",
       "certification_resume_placement": "A certification added to the 'certifications' array automatically appears in the resume's Education section; do NOT also copy it into the 'education' array (that would list it twice). Give each entry 'name', 'issuer', 'type', and 'issue_date' (YYYY-MM-DD) so it renders and sorts correctly, plus 'issue_date_display' (for example 'Sep 2026') if the formatted date should differ. Set 'include_in_resume_education' to false only to keep an entry in this file but off the resume.",
-      "certification_readme_placement": "A certification added to the 'certifications' array automatically appears in the generated README's Education section as well as the resume's; do not copy it into the 'education' array. Use include_in_readme_education (default true) and include_in_resume_education (default true) independently to keep an entry off either one."
+      "certification_readme_placement": "A certification added to the 'certifications' array automatically appears in the generated README's Education section as well as the resume's; do not copy it into the 'education' array. Use include_in_readme_education (default true) and include_in_resume_education (default true) independently to keep an entry off either one.",
+      "patent_sync": "To update the top-level 'patents' array: (1) Add one object per patent or published application, newest grant_date (or filing_date if not granted) first, and never remove or overwrite an existing entry unless the user explicitly asks. (2) If the same invention is already listed (same application_number), update that entry instead of adding a duplicate, for example when an application is granted. (3) Use these fields: id ('patent_' plus the lowercase number), title, patent_number (null until granted), type (state whether it is granted or a pending application), assignee, inventors, role, application_number, publication_number, filing_date (YYYY-MM-DD), grant_date (YYYY-MM-DD, null until granted), url, abstract, skills, suggested_resume_line. (4) Verify details against the patent page or a patent office record. Leave unverified fields null and ask the user; never guess. Confirm the user is a listed inventor before adding. (5) Never describe a pending application as a granted patent, or a co-inventor as the sole inventor. (6) Add new keywords from the entry's 'skills' to the 'skills' object, following keyword_sync_to_skills. (7) Update meta.last_updated, append to meta.change_log, and validate that the JSON is well-formed with no em dash (U+2014)."
     }
   },
   "personal_info": {
@@ -166,6 +194,37 @@
       "concentration": "Computer Science",
       "degree": "Bachelor of Science in Computer Science",
       "graduation date": "2004"
+    }
+  ],
+  "patents": [
+    {
+      "id": "patent_us12361120b2",
+      "title": "Automatic detection and secure notification of events via webhook listener",
+      "patent_number": "US12361120B2",
+      "type": "US utility patent (granted)",
+      "assignee": "Docusign, Inc.",
+      "inventors": [
+        "Radu Marin",
+        "Ketan Ratnakar Bhave",
+        "Gorkem Yakin",
+        "Robert Boyer",
+        "Alan Gene Roza",
+        "David Wilson",
+        "Dennis Jay Dole"
+      ],
+      "role": "Co-inventor",
+      "application_number": "US17/993,414",
+      "publication_number": "US20240169057A1",
+      "filing_date": "2022-11-23",
+      "grant_date": "2025-07-15",
+      "url": "https://patents.google.com/patent/US12361120B2",
+      "abstract": "A method or a system accesses an envelope stored in a first database. The envelope includes a set of secure electronic documents, a workflow of tasks, and one or more events associated with the tasks. The system also accesses a second database that stores a credential of an entity associated with the envelope. In response to authenticating the credential, the system receives and caches an access token in a third database. Further, the system monitors the events associated with the tasks in the workflow. In response to detecting an occurrence of at least one event, the system generates and sends a message with the cached access token to a webhook listener. After authentication of the entity using the access token, the webhook listener is caused to generate and send a notification to an administrator of the entity.",
+      "skills": [
+        "webhooks",
+        "access token authentication",
+        "event-driven notifications"
+      ],
+      "suggested_resume_line": "Co-inventor, US Patent 12,361,120 B2: Automatic detection and secure notification of events via webhook listener (Jul 2025)"
     }
   ],
   "summary_variants": {
@@ -239,13 +298,18 @@
       "JSON",
       "webhooks",
       "HMAC authentication",
-      "x509 certificates"
+      "x509 certificates",
+      "Nginx Proxy Manager",
+      "HTTP methods",
+      "access token authentication",
+      "event-driven notifications"
     ],
     "operating_systems": [
       "Windows",
       "Unix",
       "Linux",
-      "custom"
+      "custom",
+      "Ubuntu"
     ],
     "test_automation_frameworks": [
       "Selenium",
@@ -257,7 +321,9 @@
       "TestNG",
       "iMacros",
       "Cucumber (BDD)",
-      "Page Object Model"
+      "Page Object Model",
+      "end-to-end testing",
+      "browser automation"
     ],
     "frontend_and_mobile_testing": [
       "Angular (manual + Selenium automated testing)",
@@ -286,7 +352,9 @@
       "Team Track (defect tracking)",
       "Playwright reports",
       "Cucumber reports",
-      "test reporting"
+      "test reporting",
+      "test creation",
+      "test coverage"
     ],
     "performance_testing": [
       "JMeter"
@@ -329,7 +397,8 @@
       "Postman",
       "Resharper",
       "xDebug",
-      "rDebug"
+      "rDebug",
+      "debugging"
     ],
     "virtualization_and_infra": [
       "Docker",
@@ -339,13 +408,18 @@
       "Proxmox",
       "WSL",
       "Azure",
-      "Terraform"
+      "Terraform",
+      "Docker Compose",
+      "SSH"
     ],
     "developer_tools_and_ides": [
       "VS Code (Git/GitHub integration)",
       "Eclipse",
       "Borland JBuilder",
-      "Excel (reporting automation)"
+      "Excel (reporting automation)",
+      "GitHub Codespaces",
+      "GitHub Marketplace",
+      "feature development"
     ],
     "ai_and_automation_tooling": [
       "LLM-assisted content/document generation (Claude)",
@@ -360,7 +434,15 @@
       "Perplexity",
       "Antigravity",
       "Tabnine",
-      "prompt engineering"
+      "prompt engineering",
+      "LiteLLM",
+      "Agentic AI",
+      "Generative AI",
+      "AI harness",
+      "agentic harness design",
+      "LLM APIs",
+      "AI-assisted development",
+      "rapid prototyping"
     ],
     "methodologies": [
       "Agile",
@@ -376,7 +458,8 @@
       "Jira",
       "Confluence",
       "SharePoint",
-      "MediaWiki"
+      "MediaWiki",
+      "GitHub Projects"
     ],
     "monitoring_and_incident_mgmt": [
       "PagerDuty"
@@ -410,7 +493,7 @@
     "freelance_and_independent_work": [
       "Freelancing"
     ],
-    "skill_selection_guidance_addendum": "When rendering skills on a resume: (1) deduplicate across categories (case-insensitive) so a keyword such as Docker, Kubernetes, Node.js, MongoDB, or TFS appears only once; (2) show 'Kusto Query Language (KQL)' as one entry instead of three; (3) omit the placeholder OS value 'custom'; (4) for CI/CD-oriented JDs lead with ci_cd_and_devops, cloud_and_infrastructure_as_code, and scripting_and_automation; (5) for AI-adjacent or developer-productivity JDs also lead with ai_and_automation_tooling and the current Freelance role; (6) keep the exact JD phrasing for any keyword the knowledge base truthfully supports. New categories added in v6: cloud_and_infrastructure_as_code, scripting_and_automation, freelance_and_independent_work. v7: for test-automation, Playwright, JavaScript, BDD, or AI-in-testing JDs, surface test_automation_frameworks, frontend_and_mobile_testing, ai_and_automation_tooling, and the 'certifications' entry cydeo_js_playwright_ai_2026. v11: for GitHub Actions, CI/CD, DevOps, or workflow-automation JDs, also surface the 'certifications' entry linkedin_practical_github_actions_2026.",
+    "skill_selection_guidance_addendum": "When rendering skills on a resume: (1) deduplicate across categories (case-insensitive) so a keyword such as Docker, Kubernetes, Node.js, MongoDB, or TFS appears only once; (2) show 'Kusto Query Language (KQL)' as one entry instead of three; (3) omit the placeholder OS value 'custom'; (4) for CI/CD-oriented JDs lead with ci_cd_and_devops, cloud_and_infrastructure_as_code, and scripting_and_automation; (5) for AI-adjacent or developer-productivity JDs also lead with ai_and_automation_tooling and the current Freelance role; (6) keep the exact JD phrasing for any keyword the knowledge base truthfully supports. New categories added in v6: cloud_and_infrastructure_as_code, scripting_and_automation, freelance_and_independent_work. v7: for test-automation, Playwright, JavaScript, BDD, or AI-in-testing JDs, surface test_automation_frameworks, frontend_and_mobile_testing, ai_and_automation_tooling, and the 'certifications' entry cydeo_js_playwright_ai_2026. v11: for GitHub Actions, CI/CD, DevOps, or workflow-automation JDs, also surface the 'certifications' entry linkedin_practical_github_actions_2026. v12: added the 'security' category; for agentic or generative AI JDs, lead with ai_and_automation_tooling and the current Freelance role.",
     "backed_by_certification": {
       "note": "These skills are supported by the CYDEO certificate (see certifications[].id) and, unless also listed in a role, were not applied in an employment role.",
       "certification_id": "cydeo_js_playwright_ai_2026",
@@ -425,7 +508,10 @@
         "Playwright reports",
         "Cucumber reports"
       ]
-    }
+    },
+    "security": [
+      "security reviews"
+    ]
   },
   "work_experience": [
     {
@@ -462,7 +548,25 @@
         "WSL",
         "VirtualBox",
         "Proxmox",
-        "Docker"
+        "Docker",
+        "LiteLLM",
+        "Docker Compose",
+        "GitHub",
+        "Jenkins",
+        "Nginx Proxy Manager",
+        "Linux",
+        "Ubuntu",
+        "SSH",
+        "GitHub Marketplace",
+        "Agentic AI",
+        "Generative AI",
+        "AI harness",
+        "webhooks",
+        "HTTP methods",
+        "Postman",
+        "GitHub Codespaces",
+        "GitHub Projects",
+        "LLM APIs"
       ],
       "methodologies": [
         "DevOps",
@@ -471,7 +575,7 @@
       "bullets": [
         {
           "id": "freelance_1",
-          "text": "Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.",
+          "text": "Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.",
           "themes": [
             "freelancing",
             "software development",
@@ -487,38 +591,47 @@
             "PowerShell",
             "Bash",
             "Shell scripting"
-          ]
+          ],
+          "previous_text": "Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting."
         },
         {
           "id": "freelance_2",
-          "text": "Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript.",
+          "text": "Developed automated browser and end-to-end tests with Playwright in JavaScript and TypeScript, enhancing testing efficiency.",
           "themes": [
             "test automation",
-            "frontend testing"
+            "frontend testing",
+            "testing efficiency"
           ],
           "skills": [
             "Playwright",
             "JavaScript",
             "TypeScript",
-            "test automation"
-          ]
+            "test automation",
+            "end-to-end testing",
+            "browser automation"
+          ],
+          "previous_text": "Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript."
         },
         {
           "id": "freelance_3",
-          "text": "Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API.",
+          "text": "Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call LLM APIs for tailored generative content.",
           "themes": [
             "CI/CD",
             "DevOps",
             "automation",
-            "AI-assisted workflows"
+            "AI-assisted workflows",
+            "Generative AI"
           ],
           "skills": [
             "CI/CD",
             "GitHub Actions",
             "GitHub Workflows",
             "LLM",
-            "DevOps"
-          ]
+            "DevOps",
+            "Generative AI",
+            "LLM APIs"
+          ],
+          "previous_text": "Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API."
         },
         {
           "id": "freelance_4",
@@ -567,6 +680,52 @@
             "Windows",
             "Linux",
             "Ubuntu"
+          ]
+        },
+        {
+          "id": "freelance_7",
+          "text": "Leveraged LLM-based AI tools across software engineering work, including rapid prototyping, feature development, debugging, test creation and coverage, and security reviews.",
+          "themes": [
+            "AI-assisted development",
+            "rapid prototyping",
+            "security",
+            "test coverage"
+          ],
+          "skills": [
+            "LLM",
+            "rapid prototyping",
+            "feature development",
+            "debugging",
+            "test creation",
+            "test coverage",
+            "security reviews"
+          ]
+        },
+        {
+          "id": "freelance_8",
+          "text": "Published an LLM-powered AI career coach to the GitHub Marketplace, the first such tool published there.",
+          "themes": [
+            "AI tooling",
+            "product delivery",
+            "open source"
+          ],
+          "skills": [
+            "LLM",
+            "Generative AI",
+            "GitHub Marketplace"
+          ]
+        },
+        {
+          "id": "freelance_9",
+          "text": "Designed agentic harness tools for integration into software solutions.",
+          "themes": [
+            "Agentic AI",
+            "AI tooling",
+            "integration"
+          ],
+          "skills": [
+            "Agentic AI",
+            "AI harness"
           ]
         }
       ],
@@ -1298,7 +1457,8 @@
       "Hands-on manual and Selenium-automated testing experience with Angular and React front-end applications, plus manual mobile testing experience.",
       "Current applied AI and automation work: local LLM workflows with Ollama, AI-assisted development with GitHub Copilot, Claude Code, and Claude.ai, and CI/CD design with GitHub Actions.",
       "Recent formal training: CYDEO JavaScript and Playwright Automation with AI Program (Sep 2026), covering Playwright, Cucumber BDD, Page Object Model, parallel and cross-browser testing, Jenkins CI, and AI-assisted testing tools.",
-      "Recent formal training: LinkedIn Learning 'Practical GitHub Actions' (Nov 2026), reinforcing hands-on GitHub Actions CI/CD pipeline design."
+      "Recent formal training: LinkedIn Learning 'Practical GitHub Actions' (Nov 2026), reinforcing hands-on GitHub Actions CI/CD pipeline design.",
+      "Named co-inventor on granted US Patent 12,361,120 B2 (Docusign, Jul 2025) covering secure event notification via webhook listeners."
     ],
     "potential_gaps_to_be_mindful_of": [],
     "current_phase_note": "From 2025-08 to present: Freelance Software Engineer focused on test and workflow automation (Playwright, JavaScript, TypeScript, Python), scripting (PowerShell, Bash, shell scripting), CI/CD with GitHub Actions, and applied LLM/AI tooling (Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity)."
