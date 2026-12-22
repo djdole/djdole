@@ -15,27 +15,28 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ## 🛠️ Skills
 
 **Languages:** C#, Ruby, Python, Java, PHP, Node.js, Bash, PowerShell, C++, Lisp, Visual Basic, JavaScript, TypeScript, Shell scripting<br>
-**APIs & Web Servers:** REST API design, Apache HTTPD/Tomcat, IIS, nginx, Node.js, MongoDB, SOAP, XML, JSON, webhooks, HMAC authentication, x509 certificates<br>
-**Operating Systems:** Windows, Unix, Linux, custom<br>
-**Test Automation Frameworks:** Selenium, Playwright, Echo, Docusign's SAW Ruby framework, KAF (Kahuna Automation Framework), custom API test/automation harnesses, TestNG, iMacros, Cucumber (BDD), Page Object Model<br>
+**APIs & Web Servers:** REST API design, Apache HTTPD/Tomcat, IIS, nginx, Node.js, MongoDB, SOAP, XML, JSON, webhooks, HMAC authentication, x509 certificates, Nginx Proxy Manager, HTTP methods, access token authentication, event-driven notifications<br>
+**Operating Systems:** Windows, Unix, Linux, custom, Ubuntu<br>
+**Test Automation Frameworks:** Selenium, Playwright, Echo, Docusign's SAW Ruby framework, KAF (Kahuna Automation Framework), custom API test/automation harnesses, TestNG, iMacros, Cucumber (BDD), Page Object Model, end-to-end testing, browser automation<br>
 **Frontend & Mobile Testing:** Angular (manual + Selenium automated testing), React (manual + Selenium automated testing), mobile application manual testing, Playwright (JavaScript/TypeScript), Java Swing (desktop UI), Cross-browser testing, Parallel testing<br>
 **Unit & Integration Testing:** nUnit, xUnit, junit, PHPUnit, WTT (Microsoft internal), SAW (Docusign internal), TestNG<br>
-**Test Management & Planning:** MTM, TFS, test plan design, bug triage, exploratory testing (black/white box), Team Track (defect tracking), Playwright reports, Cucumber reports, test reporting<br>
+**Test Management & Planning:** MTM, TFS, test plan design, bug triage, exploratory testing (black/white box), Team Track (defect tracking), Playwright reports, Cucumber reports, test reporting, test creation, test coverage<br>
 **Performance Testing:** JMeter<br>
 **CI/CD & DevOps:** Jenkins, Hudson, Octopus, Azure Pipelines, GitHub Actions / GitHub Workflows, Docker, Kubernetes, Ansible, CI/CD, CI/CD pipelines, Continuous Integration/Continuous Delivery (CI/CD), Terraform, Azure, Ant, GitHub<br>
 **Databases & Query Languages:** SQL, Kusto, MongoDB, Kusto Query Language, KQL, Oracle SQL<br>
 **Version Control:** Git, Mercurial, TFS, Source Depot, PVCS, GitHub<br>
-**Debugging & Diagnostics:** Fiddler, Postman, Resharper, xDebug, rDebug<br>
-**Virtualization & Infra:** Docker, Kubernetes, HyperV, VirtualBox, Proxmox, WSL, Azure, Terraform<br>
-**Developer Tools & IDEs:** VS Code (Git/GitHub integration), Eclipse, Borland JBuilder, Excel (reporting automation)<br>
-**AI & Automation Tooling:** LLM-assisted content/document generation (Claude), structured JSON knowledge-base design for LLM consumption, prompt/instruction engineering for repeatable AI workflows, AI-assisted CI/CD pipeline design (GitHub Actions + LLM API), LLM, Ollama (local LLM hosting), GitHub Copilot, Claude Code, Claude.ai, Perplexity, Antigravity, Tabnine, prompt engineering<br>
+**Debugging & Diagnostics:** Fiddler, Postman, Resharper, xDebug, rDebug, debugging<br>
+**Virtualization & Infra:** Docker, Kubernetes, HyperV, VirtualBox, Proxmox, WSL, Azure, Terraform, Docker Compose, SSH<br>
+**Developer Tools & IDEs:** VS Code (Git/GitHub integration), Eclipse, Borland JBuilder, Excel (reporting automation), GitHub Codespaces, GitHub Marketplace, feature development<br>
+**AI & Automation Tooling:** LLM-assisted content/document generation (Claude), structured JSON knowledge-base design for LLM consumption, prompt/instruction engineering for repeatable AI workflows, AI-assisted CI/CD pipeline design (GitHub Actions + LLM API), LLM, Ollama (local LLM hosting), GitHub Copilot, Claude Code, Claude.ai, Perplexity, Antigravity, Tabnine, prompt engineering, LiteLLM, Agentic AI, Generative AI, AI harness, agentic harness design, LLM APIs, AI-assisted development, rapid prototyping<br>
 **Methodologies:** Agile, Scrum, Kanban, TDD, Waterfall, DevOps, Freelancing, BDD (Behavior-Driven Development)<br>
-**Collaboration & Docs:** Jira, Confluence, SharePoint, MediaWiki<br>
+**Collaboration & Docs:** Jira, Confluence, SharePoint, MediaWiki, GitHub Projects<br>
 **Monitoring / Incident Mgmt:** PagerDuty<br>
 **Soft Skills:** listening, empathy, communication, understanding, delegation, collaboration, critical thinking, adaptability<br>
 **Cloud And Infrastructure As Code:** Azure, Terraform, Docker, Kubernetes, Ansible<br>
 **Scripting And Automation:** PowerShell, Bash, Shell scripting, Python, JavaScript, TypeScript<br>
 **Freelance And Independent Work:** Freelancing<br>
+**Security:** security reviews<br>
 
 ---
 
@@ -44,12 +45,15 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ### Software Development Engineer
 #### Freelance (Self-Employed)  -  **Aug 2025 to Present**
 * Freelancing, Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity
-    - Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
-    - Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript.
-    - Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API.
+    - Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.
+    - Developed automated browser and end-to-end tests with Playwright in JavaScript and TypeScript, enhancing testing efficiency.
+    - Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call LLM APIs for tailored generative content.
     - Designed a structured JSON knowledge base and repeatable prompt instructions that let a local LLM running on Ollama generate tailored resumes and cover letters.
     - Applied AI-assisted development tools, including GitHub Copilot, Claude Code, Claude.ai, and Perplexity, to accelerate coding, debugging, research, and documentation.
     - Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments.
+    - Leveraged LLM-based AI tools across software engineering work, including rapid prototyping, feature development, debugging, test creation and coverage, and security reviews.
+    - Published an LLM-powered AI career coach to the GitHub Marketplace, the first such tool published there.
+    - Designed agentic harness tools for integration into software solutions.
 
 ### Software Developer
 #### Docusign, Inc.  -  **Mar 2024 to Jul 2025**
@@ -146,6 +150,7 @@ Issued Sep 2026
 - Current applied AI and automation work: local LLM workflows with Ollama, AI-assisted development with GitHub Copilot, Claude Code, and Claude.ai, and CI/CD design with GitHub Actions.
 - Recent formal training: CYDEO JavaScript and Playwright Automation with AI Program (Sep 2026), covering Playwright, Cucumber BDD, Page Object Model, parallel and cross-browser testing, Jenkins CI, and AI-assisted testing tools.
 - Recent formal training: LinkedIn Learning 'Practical GitHub Actions' (Nov 2026), reinforcing hands-on GitHub Actions CI/CD pipeline design.
+- Named co-inventor on granted US Patent 12,361,120 B2 (Docusign, Jul 2025) covering secure event notification via webhook listeners.
 
 ---
 

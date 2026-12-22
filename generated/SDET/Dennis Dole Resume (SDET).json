@@ -37,7 +37,11 @@
         "JSON",
         "webhooks",
         "HMAC authentication",
-        "x509 certificates"
+        "x509 certificates",
+        "Nginx Proxy Manager",
+        "HTTP methods",
+        "access token authentication",
+        "event-driven notifications"
       ]
     },
     {
@@ -46,7 +50,8 @@
         "Windows",
         "Unix",
         "Linux",
-        "custom"
+        "custom",
+        "Ubuntu"
       ]
     },
     {
@@ -61,7 +66,9 @@
         "TestNG",
         "iMacros",
         "Cucumber (BDD)",
-        "Page Object Model"
+        "Page Object Model",
+        "end-to-end testing",
+        "browser automation"
       ]
     },
     {
@@ -99,7 +106,9 @@
         "Team Track (defect tracking)",
         "Playwright reports",
         "Cucumber reports",
-        "test reporting"
+        "test reporting",
+        "test creation",
+        "test coverage"
       ]
     },
     {
@@ -157,7 +166,8 @@
         "Postman",
         "Resharper",
         "xDebug",
-        "rDebug"
+        "rDebug",
+        "debugging"
       ]
     },
     {
@@ -170,7 +180,9 @@
         "Proxmox",
         "WSL",
         "Azure",
-        "Terraform"
+        "Terraform",
+        "Docker Compose",
+        "SSH"
       ]
     },
     {
@@ -179,7 +191,10 @@
         "VS Code (Git/GitHub integration)",
         "Eclipse",
         "Borland JBuilder",
-        "Excel (reporting automation)"
+        "Excel (reporting automation)",
+        "GitHub Codespaces",
+        "GitHub Marketplace",
+        "feature development"
       ]
     },
     {
@@ -197,7 +212,15 @@
         "Perplexity",
         "Antigravity",
         "Tabnine",
-        "prompt engineering"
+        "prompt engineering",
+        "LiteLLM",
+        "Agentic AI",
+        "Generative AI",
+        "AI harness",
+        "agentic harness design",
+        "LLM APIs",
+        "AI-assisted development",
+        "rapid prototyping"
       ]
     },
     {
@@ -219,7 +242,8 @@
         "Jira",
         "Confluence",
         "SharePoint",
-        "MediaWiki"
+        "MediaWiki",
+        "GitHub Projects"
       ]
     },
     {
@@ -267,6 +291,12 @@
       "items": [
         "Freelancing"
       ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "security reviews"
+      ]
     }
   ],
   "work_experience": [
@@ -276,12 +306,15 @@
       "date_range": "Aug 2025 to Present",
       "team_context": "Freelancing, Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity",
       "bullets": [
-        "Delivered freelance software engineering and automation work using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.",
-        "Built automated browser and end-to-end tests with Playwright in JavaScript and TypeScript.",
-        "Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call an LLM API.",
+        "Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.",
+        "Developed automated browser and end-to-end tests with Playwright in JavaScript and TypeScript, enhancing testing efficiency.",
+        "Designed CI/CD pipelines using GitHub Actions to automate build, test, and release workflows, including AI-assisted pipelines that call LLM APIs for tailored generative content.",
         "Designed a structured JSON knowledge base and repeatable prompt instructions that let a local LLM running on Ollama generate tailored resumes and cover letters.",
         "Applied AI-assisted development tools, including GitHub Copilot, Claude Code, Claude.ai, and Perplexity, to accelerate coding, debugging, research, and documentation.",
-        "Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments."
+        "Wrote PowerShell, Bash, and shell scripts to automate repetitive setup, testing, and deployment tasks across Windows and Linux environments.",
+        "Leveraged LLM-based AI tools across software engineering work, including rapid prototyping, feature development, debugging, test creation and coverage, and security reviews.",
+        "Published an LLM-powered AI career coach to the GitHub Marketplace, the first such tool published there.",
+        "Designed agentic harness tools for integration into software solutions."
       ]
     },
     {
