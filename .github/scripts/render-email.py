@@ -194,7 +194,12 @@ def main(env=None, to_html=github_markdown_to_html) -> int:
         template_text = DEFAULT_TEMPLATE
         print(f"::notice::No {template_path} in this repository; using the built-in default layout.")
     values = build_values(env, Path(report_path).read_text(encoding="utf-8"))
-    subject, plain, document, unknown = render(template_text, values, to_html)
+    try:
+        subject, plain, document, unknown = render(template_text, values, to_html)
+    except (subprocess.CalledProcessError, OSError) as e:
+        detail = one_line(getattr(e, "stderr", None) or str(e))[:500]
+        print(f"::error::Could not convert the email to HTML with the GitHub CLI (gh): {detail}")
+        return 1
     for name in sorted(unknown):
         print(f"::warning::Unknown placeholder {{{{{name}}}}} in the email template; left as typed.")
     out = Path(env.get("OUT_DIR") or ".")
