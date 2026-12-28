@@ -12,6 +12,8 @@ on:
     # Only regenerate when an input changes, so merging the generated PR
     # does not start another run.
     paths:
+      - profile.data
+      - profile.crypt
       - profile.json
       - README.template.md
       - RESUME.template.md
