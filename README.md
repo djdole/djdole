@@ -8,7 +8,7 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 🔗 [ORCID](https://orcid.org/0000-0002-4442-0336)<br>
 🔗 [LinkedIn](https://www.linkedin.com/in/djdole/)<br>
 🔗 [GitHub](https://github.com/djdole)<br>
-🔗 [Portfolio](https://github.com/BitwiseThought-net)
+🔗 [BitwiseThought-net](https://github.com/BitwiseThought-net)
 
 ---
 
