@@ -1,8 +1,10 @@
 # Regenerates README.md, resumes and cover letters when profile.json or a template changes,
 # then opens a pull request. Copy to .github/workflows/auto-generate.yml in your profile repository.
 #
-# Needs: profile.json, and the secrets LITELLM_BASE_URL and LITELLM_API_KEY.
-# Optional variables: LITELLM_MODEL, CAREER_COACH_RUNNER.
+# Needs: your profile (profile.json, profile.data or profile.crypt) and the secrets LITELLM_BASE_URL and LITELLM_API_KEY.
+# Optional variables: LITELLM_MODEL, CAREER_COACH_RUNNER, PROFILE_PATH.
+# Encrypted profile: add the secret PROFILE_ENCRYPT_KEY. Needs release v1.1.0 or later of
+# LLM-Career-Coach; older releases only read a plain profile.json.
 # Also enable Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 name: Generate files
 
@@ -12,7 +14,10 @@ on:
     # Only regenerate when an input changes, so merging the generated PR
     # does not start another run.
     paths:
+      # Add your own path here if you set PROFILE_PATH.
       - profile.data
+      - profile.crypt
+      - profile.json
       - README.template.md
       - RESUME.template.md
       - .github/workflows/auto-generate.yml
@@ -42,6 +47,10 @@ jobs:
       - name: Generate README.md
         uses: BitwiseThought-net/LLM-Career-Coach/generate-readme@v1
         with:
+          knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
+          profile-encrypt: ${{ vars.PROFILE_ENCRYPT || secrets.PROFILE_ENCRYPT || 'true' }}
+          profile-encrypt-algorithm: ${{ vars.PROFILE_ENCRYPT_ALGORITHM || secrets.PROFILE_ENCRYPT_ALGORITHM || 'AES-256-GCM' }}
+          profile-encrypt-key: ${{ secrets.PROFILE_ENCRYPT_KEY }}
           litellm-base-url: ${{ secrets.LITELLM_BASE_URL }}
           litellm-api-key: ${{ secrets.LITELLM_API_KEY }}
           litellm-model: ${{ vars.LITELLM_MODEL || secrets.LITELLM_MODEL }}
@@ -74,6 +83,10 @@ jobs:
       - name: Generate Resume(s)
         uses: BitwiseThought-net/LLM-Career-Coach/generate-resume@v1
         with:
+          knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
+          profile-encrypt: ${{ vars.PROFILE_ENCRYPT || secrets.PROFILE_ENCRYPT || 'true' }}
+          profile-encrypt-algorithm: ${{ vars.PROFILE_ENCRYPT_ALGORITHM || secrets.PROFILE_ENCRYPT_ALGORITHM || 'AES-256-GCM' }}
+          profile-encrypt-key: ${{ secrets.PROFILE_ENCRYPT_KEY }}
           litellm-base-url: ${{ secrets.LITELLM_BASE_URL }}
           litellm-api-key: ${{ secrets.LITELLM_API_KEY }}
           litellm-model: ${{ vars.LITELLM_MODEL || secrets.LITELLM_MODEL }}
@@ -106,6 +119,10 @@ jobs:
       - name: Generate Coverletter(s)
         uses: BitwiseThought-net/LLM-Career-Coach/generate-coverletter@v1
         with:
+          knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
+          profile-encrypt: ${{ vars.PROFILE_ENCRYPT || secrets.PROFILE_ENCRYPT || 'true' }}
+          profile-encrypt-algorithm: ${{ vars.PROFILE_ENCRYPT_ALGORITHM || secrets.PROFILE_ENCRYPT_ALGORITHM || 'AES-256-GCM' }}
+          profile-encrypt-key: ${{ secrets.PROFILE_ENCRYPT_KEY }}
           litellm-base-url: ${{ secrets.LITELLM_BASE_URL }}
           litellm-api-key: ${{ secrets.LITELLM_API_KEY }}
           litellm-model: ${{ vars.LITELLM_MODEL || secrets.LITELLM_MODEL }}
@@ -150,6 +167,16 @@ jobs:
           name: cover-letters
           path: generated
 
+      # Encrypts a profile that is still plain text. Does nothing without PROFILE_ENCRYPT_KEY.
+      - name: Encrypt the profile
+        id: encrypt
+        uses: BitwiseThought-net/LLM-Career-Coach/encrypt-profile@v1
+        with:
+          knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
+          profile-encrypt: ${{ vars.PROFILE_ENCRYPT || secrets.PROFILE_ENCRYPT || 'true' }}
+          profile-encrypt-algorithm: ${{ vars.PROFILE_ENCRYPT_ALGORITHM || secrets.PROFILE_ENCRYPT_ALGORITHM || 'AES-256-GCM' }}
+          profile-encrypt-key: ${{ secrets.PROFILE_ENCRYPT_KEY }}
+
       - name: Create a timestamp
         id: timestamp
         run: echo "value=$(date -u +'%Y-%m-%d %H:%M:%S UTC')" >> "$GITHUB_OUTPUT"
@@ -166,7 +193,7 @@ jobs:
           add-paths: |
             generated
             README.md
+            ${{ steps.encrypt.outputs.path }}
           commit-message: "${{ steps.timestamp.outputs.value }} Regenerate resumes, cover letters and README.md"
-          title: "Auto: regenerate files from profile.json"
-          body: LLM output. Read the diff before merging.
-          
+          title: "Auto: regenerate files from your profile"
+          body: LLM output. Read the diff before merging.       
