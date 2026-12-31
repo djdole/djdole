@@ -21,6 +21,10 @@ on:
       job:
         description: Job posting URL or text
         required: true
+      coach-ref:
+        description: LLM-Career-Coach branch, tag or commit to run
+        required: false
+        default: v1
 permissions:
   contents: read
 jobs:
@@ -30,7 +34,15 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: BitwiseThought-net/LLM-Career-Coach/analyze-job-fit@v1
+      # "uses:" cannot contain an expression, so check out the chosen ref and run the action from it.
+      - uses: actions/checkout@v5
+        with:
+          repository: BitwiseThought-net/LLM-Career-Coach
+          ref: ${{ inputs.coach-ref || 'v1' }}
+          path: .career-coach
+          persist-credentials: false
+
+      - uses: ./.career-coach/analyze-job-fit
         id: results
         with:
           knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
