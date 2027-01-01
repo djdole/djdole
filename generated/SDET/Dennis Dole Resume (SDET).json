@@ -41,7 +41,8 @@
         "Nginx Proxy Manager",
         "HTTP methods",
         "access token authentication",
-        "event-driven notifications"
+        "event-driven notifications",
+        "Express"
       ]
     },
     {
@@ -92,7 +93,9 @@
         "PHPUnit",
         "WTT (Microsoft internal)",
         "SAW (Docusign internal)",
-        "TestNG"
+        "TestNG",
+        "Jest",
+        "Bats"
       ]
     },
     {
@@ -134,7 +137,8 @@
         "Terraform",
         "Azure",
         "Ant",
-        "GitHub"
+        "GitHub",
+        "CMake"
       ]
     },
     {
@@ -194,7 +198,18 @@
         "Excel (reporting automation)",
         "GitHub Codespaces",
         "GitHub Marketplace",
-        "feature development"
+        "feature development",
+        "discord.py",
+        "React",
+        "Chrome extension",
+        "FFmpeg",
+        "ALSA",
+        "SDL2",
+        "OpenCL",
+        "MusicBrainz",
+        "Open Library",
+        "Plex",
+        "Raspberry Pi"
       ]
     },
     {
@@ -220,7 +235,12 @@
         "agentic harness design",
         "LLM APIs",
         "AI-assisted development",
-        "rapid prototyping"
+        "rapid prototyping",
+        "Ollama",
+        "OpenAI API",
+        "Anthropic API",
+        "AWS Bedrock",
+        "Azure OpenAI"
       ]
     },
     {
@@ -249,7 +269,9 @@
     {
       "category": "Monitoring / Incident Mgmt",
       "items": [
-        "PagerDuty"
+        "PagerDuty",
+        "Prometheus",
+        "Grafana"
       ]
     },
     {
@@ -295,7 +317,8 @@
     {
       "category": "Security",
       "items": [
-        "security reviews"
+        "security reviews",
+        "AES-256-GCM"
       ]
     }
   ],

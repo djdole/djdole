@@ -15,28 +15,28 @@ Software Developer with years of valuable experience at Docusign, Microsoft, and
 ## 🛠️ Skills
 
 **Languages:** C#, Ruby, Python, Java, PHP, Node.js, Bash, PowerShell, C++, Lisp, Visual Basic, JavaScript, TypeScript, Shell scripting<br>
-**APIs & Web Servers:** REST API design, Apache HTTPD/Tomcat, IIS, nginx, Node.js, MongoDB, SOAP, XML, JSON, webhooks, HMAC authentication, x509 certificates, Nginx Proxy Manager, HTTP methods, access token authentication, event-driven notifications<br>
+**APIs & Web Servers:** REST API design, Apache HTTPD/Tomcat, IIS, nginx, Node.js, MongoDB, SOAP, XML, JSON, webhooks, HMAC authentication, x509 certificates, Nginx Proxy Manager, HTTP methods, access token authentication, event-driven notifications, Express<br>
 **Operating Systems:** Windows, Unix, Linux, custom, Ubuntu<br>
 **Test Automation Frameworks:** Selenium, Playwright, Echo, Docusign's SAW Ruby framework, KAF (Kahuna Automation Framework), custom API test/automation harnesses, TestNG, iMacros, Cucumber (BDD), Page Object Model, end-to-end testing, browser automation<br>
 **Frontend & Mobile Testing:** Angular (manual + Selenium automated testing), React (manual + Selenium automated testing), mobile application manual testing, Playwright (JavaScript/TypeScript), Java Swing (desktop UI), Cross-browser testing, Parallel testing<br>
-**Unit & Integration Testing:** nUnit, xUnit, junit, PHPUnit, WTT (Microsoft internal), SAW (Docusign internal), TestNG<br>
+**Unit & Integration Testing:** nUnit, xUnit, junit, PHPUnit, WTT (Microsoft internal), SAW (Docusign internal), TestNG, Jest, Bats<br>
 **Test Management & Planning:** MTM, TFS, test plan design, bug triage, exploratory testing (black/white box), Team Track (defect tracking), Playwright reports, Cucumber reports, test reporting, test creation, test coverage<br>
 **Performance Testing:** JMeter<br>
-**CI/CD & DevOps:** Jenkins, Hudson, Octopus, Azure Pipelines, GitHub Actions / GitHub Workflows, Docker, Kubernetes, Ansible, CI/CD, CI/CD pipelines, Continuous Integration/Continuous Delivery (CI/CD), Terraform, Azure, Ant, GitHub<br>
+**CI/CD & DevOps:** Jenkins, Hudson, Octopus, Azure Pipelines, GitHub Actions / GitHub Workflows, Docker, Kubernetes, Ansible, CI/CD, CI/CD pipelines, Continuous Integration/Continuous Delivery (CI/CD), Terraform, Azure, Ant, GitHub, CMake<br>
 **Databases & Query Languages:** SQL, Kusto, MongoDB, Kusto Query Language, KQL, Oracle SQL<br>
 **Version Control:** Git, Mercurial, TFS, Source Depot, PVCS, GitHub<br>
 **Debugging & Diagnostics:** Fiddler, Postman, Resharper, xDebug, rDebug, debugging<br>
 **Virtualization & Infra:** Docker, Kubernetes, HyperV, VirtualBox, Proxmox, WSL, Azure, Terraform, Docker Compose, SSH<br>
-**Developer Tools & IDEs:** VS Code (Git/GitHub integration), Eclipse, Borland JBuilder, Excel (reporting automation), GitHub Codespaces, GitHub Marketplace, feature development<br>
-**AI & Automation Tooling:** LLM-assisted content/document generation (Claude), structured JSON knowledge-base design for LLM consumption, prompt/instruction engineering for repeatable AI workflows, AI-assisted CI/CD pipeline design (GitHub Actions + LLM API), LLM, Ollama (local LLM hosting), GitHub Copilot, Claude Code, Claude.ai, Perplexity, Antigravity, Tabnine, prompt engineering, LiteLLM, Agentic AI, Generative AI, AI harness, agentic harness design, LLM APIs, AI-assisted development, rapid prototyping<br>
+**Developer Tools & IDEs:** VS Code (Git/GitHub integration), Eclipse, Borland JBuilder, Excel (reporting automation), GitHub Codespaces, GitHub Marketplace, feature development, discord.py, React, Chrome extension, FFmpeg, ALSA, SDL2, OpenCL, MusicBrainz, Open Library, Plex, Raspberry Pi<br>
+**AI & Automation Tooling:** LLM-assisted content/document generation (Claude), structured JSON knowledge-base design for LLM consumption, prompt/instruction engineering for repeatable AI workflows, AI-assisted CI/CD pipeline design (GitHub Actions + LLM API), LLM, Ollama (local LLM hosting), GitHub Copilot, Claude Code, Claude.ai, Perplexity, Antigravity, Tabnine, prompt engineering, LiteLLM, Agentic AI, Generative AI, AI harness, agentic harness design, LLM APIs, AI-assisted development, rapid prototyping, Ollama, OpenAI API, Anthropic API, AWS Bedrock, Azure OpenAI<br>
 **Methodologies:** Agile, Scrum, Kanban, TDD, Waterfall, DevOps, Freelancing, BDD (Behavior-Driven Development)<br>
 **Collaboration & Docs:** Jira, Confluence, SharePoint, MediaWiki, GitHub Projects<br>
-**Monitoring / Incident Mgmt:** PagerDuty<br>
+**Monitoring / Incident Mgmt:** PagerDuty, Prometheus, Grafana<br>
 **Soft Skills:** listening, empathy, communication, understanding, delegation, collaboration, critical thinking, adaptability<br>
 **Cloud And Infrastructure As Code:** Azure, Terraform, Docker, Kubernetes, Ansible<br>
 **Scripting And Automation:** PowerShell, Bash, Shell scripting, Python, JavaScript, TypeScript<br>
 **Freelance And Independent Work:** Freelancing<br>
-**Security:** security reviews<br>
+**Security:** security reviews, AES-256-GCM<br>
 
 ---
 

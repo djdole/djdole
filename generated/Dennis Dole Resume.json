@@ -41,7 +41,8 @@
         "Nginx Proxy Manager",
         "HTTP methods",
         "access token authentication",
-        "event-driven notifications"
+        "event-driven notifications",
+        "Express"
       ]
     },
     {
@@ -92,7 +93,9 @@
         "PHPUnit",
         "WTT (Microsoft internal)",
         "SAW (Docusign internal)",
-        "TestNG"
+        "TestNG",
+        "Jest",
+        "Bats"
       ]
     },
     {
@@ -134,7 +137,8 @@
         "Terraform",
         "Azure",
         "Ant",
-        "GitHub"
+        "GitHub",
+        "CMake"
       ]
     },
     {
@@ -194,7 +198,18 @@
         "Excel (reporting automation)",
         "GitHub Codespaces",
         "GitHub Marketplace",
-        "feature development"
+        "feature development",
+        "discord.py",
+        "React",
+        "Chrome extension",
+        "FFmpeg",
+        "ALSA",
+        "SDL2",
+        "OpenCL",
+        "MusicBrainz",
+        "Open Library",
+        "Plex",
+        "Raspberry Pi"
       ]
     },
     {
@@ -220,7 +235,12 @@
         "agentic harness design",
         "LLM APIs",
         "AI-assisted development",
-        "rapid prototyping"
+        "rapid prototyping",
+        "Ollama",
+        "OpenAI API",
+        "Anthropic API",
+        "AWS Bedrock",
+        "Azure OpenAI"
       ]
     },
     {
@@ -249,7 +269,9 @@
     {
       "category": "Monitoring / Incident Mgmt",
       "items": [
-        "PagerDuty"
+        "PagerDuty",
+        "Prometheus",
+        "Grafana"
       ]
     },
     {
@@ -295,7 +317,8 @@
     {
       "category": "Security",
       "items": [
-        "security reviews"
+        "security reviews",
+        "AES-256-GCM"
       ]
     }
   ],
@@ -303,7 +326,7 @@
     {
       "title": "Developer",
       "company": "Freelance (Self-Employed)",
-      "date_range": "Jul 2025 to Present",
+      "date_range": "2025-07 to Present",
       "team_context": "Playwright, JavaScript, TypeScript, Python, PowerShell, Bash, Shell scripting, CI/CD, GitHub Actions, LLM, Ollama, GitHub Copilot, Claude Code, Claude.ai, Perplexity",
       "bullets": [
         "Delivered freelance software engineering and automation solutions using Python, JavaScript, TypeScript, PowerShell, Bash, and shell scripting.",
@@ -320,7 +343,7 @@
     {
       "title": "Software Developer",
       "company": "Docusign, Inc.",
-      "date_range": "Mar 2024 to Jul 2025",
+      "date_range": "2024-03 to 2025-07",
       "team_context": "Docusign Connect, Connect Test Listener (webhook), Ruby Webhook Test Interface, x509 Certificate Management",
       "bullets": [
         "Designed, implemented, and maintained the Connect Team APIListener webhook tool, a production service used for automated end-to-end validation of webhook delivery.",
@@ -333,7 +356,7 @@
     {
       "title": "Software Design Engineer in Test (SDET)",
       "company": "Docusign, Inc.",
-      "date_range": "Nov 2013 to Mar 2024",
+      "date_range": "2013-11 to 2024-03",
       "team_context": "Docusign Connect, Product Incubation Team, Docusign Print Tool (deprecated)",
       "bullets": [
         "Designed and built automated test frameworks and a custom API request communication layer using NUnit and Selenium.",
@@ -353,7 +376,7 @@
     {
       "title": "SDET2",
       "company": "Microsoft Engineering Excellence",
-      "date_range": "Jan 2012 to Jun 2013",
+      "date_range": "2012-01 to 2013-06",
       "team_context": "Team Foundation Server, Microsoft Test Manager, C#",
       "bullets": [
         "Designed and implemented automated tests for Quality Essentials v3 Client and Server.",
@@ -363,7 +386,7 @@
     {
       "title": "SDET2",
       "company": "Amazon",
-      "date_range": "Nov 2011 to Jan 2012",
+      "date_range": "2011-11 to 2012-01",
       "team_context": "Linux, Eclipse, Hudson, Ant, TestNG, Java, Selenium",
       "bullets": [
         "Automated manual test cases to improve execution efficiency and coverage."
@@ -372,7 +395,7 @@
     {
       "title": "SDET",
       "company": "Microsoft Live",
-      "date_range": "Apr 2011 to Oct 2011",
+      "date_range": "2011-04 to 2011-10",
       "team_context": "C#, SQL, WTT, Kahuna Automation Framework (KAF), NUnit, Source Depot, HyperV, Octopus",
       "bullets": [
         "Designed and implemented a KAF-based test automation framework to execute Build Verification Tests (BVTs) for the BaR team.",
@@ -383,7 +406,7 @@
     {
       "title": "SDET",
       "company": "Microsoft Health Solutions Group",
-      "date_range": "Feb 2008 to Nov 2010",
+      "date_range": "2008-02 to 2010-11",
       "team_context": "C#, SQL, WTT, Echo, KAF, NUnit, iMacros, REST, XML, HyperV",
       "bullets": [
         "Designed, updated, and maintained test plans for owned and shared product features.",
@@ -396,7 +419,7 @@
     {
       "title": "Software Engineer",
       "company": "Cosworth Tech Inc. / MAHLE Powertrain LLC",
-      "date_range": "Mar 2006 to Feb 2008",
+      "date_range": "2006-03 to 2008-02",
       "team_context": "Borland JBuilder, Java, Swing, Borland C++, Oracle SQL, PVCS/Serena",
       "bullets": [
         "Designed, developed, and debugged desktop applications using Borland C++ and Java, resolving defects tracked in Team Track.",
@@ -406,7 +429,7 @@
     {
       "title": "Quality Assurance Engineer",
       "company": "Cosworth Tech Inc. / MAHLE Powertrain LLC",
-      "date_range": "Mar 2005 to Aug 2006",
+      "date_range": "2005-03 to 2006-08",
       "team_context": "Excel, iMacros, Visual Basic, Team Track",
       "bullets": [
         "Developed and maintained system and regression test plans for existing and new software applications.",
