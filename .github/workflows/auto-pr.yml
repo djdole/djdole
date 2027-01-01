@@ -5,7 +5,31 @@ on:
       - main
 
 jobs:
+  verify-profile:
+    name: Verify the profile
+    # Runs started by Dependabot are not given the secret.
+    if: github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: Verify the profile
+        uses: BitwiseThought-net/LLM-Career-Coach/verify-profile@v1
+        with:
+          knowledge-base: ${{ vars.PROFILE_PATH || secrets.PROFILE_PATH }}
+          profile-encrypt-key: ${{ secrets.PROFILE_ENCRYPT_KEY }}
+
   create-pr:
+    needs: verify-profile
+    # No pull request when the check fails. A skipped check does not block it.
+    if: ${{ !cancelled() && needs.verify-profile.result != 'failure' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
